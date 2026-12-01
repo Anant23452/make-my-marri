@@ -1,6 +1,6 @@
 # Project progress
 
-Last updated: 8 October 2026
+Last updated: 1 December 2026
 
 Milestone progress: `[##----------]` **2 of 12 complete (17%)**.
 This counts equally weighted milestones, not effort or production readiness.
@@ -183,7 +183,15 @@ The planning starter saves only to local browser storage. It does not create an 
 - /plan opens a dashboard directly for exactly one accessible wedding; multiple accessible weddings keep the selector. Invitation acceptance opens its wedding dashboard; saved wedding and family navigation are connected.
 - Validation: calendar tests passed across Kolkata midnight and past/today/future wedding dates. TypeScript, lint, git diff --check, and live Owner/Editor/Viewer role/privacy/login-route tests passed. Fabricated records were removed and no external emails sent. Production build passed, including all dashboard routes. Browser /plan correctly showed sign-in when unauthenticated; authenticated visual review pending.
 - Dashboard milestone remains incomplete because future domain summaries are unbuilt. Progress stays 2 of 12.
+
+### Repository overview refresh — 1 December 2026
+
+- Updated the root README to describe the existing account, wedding, family, and dashboard slices while preserving the 2-of-12 milestone count and documented release gaps.
+- Added accurate local configuration guidance, source links, and the existing validation commands. No application behavior or milestone status changed.
+- Validation: checked referenced source paths and package scripts. No database integration tests, email delivery, deployment, or browser validation were run for this documentation-only change.
+
 ## Updating this file
 
 
 Record each meaningful change with its date, outcome, checks performed, and remaining limitations. Check a milestone only when its stated scope is complete, and recalculate the bar/count/percentage together. The PRD and design documents remain authoritative for scope and architecture.
+
