@@ -190,6 +190,12 @@ The planning starter saves only to local browser storage. It does not create an 
 - Added accurate local configuration guidance, source links, and the existing validation commands. No application behavior or milestone status changed.
 - Validation: checked referenced source paths and package scripts. No database integration tests, email delivery, deployment, or browser validation were run for this documentation-only change.
 
+### Dependency security updates — 1 December 2026
+
+- Updated Next.js and its ESLint configuration from 16.3.8 to 16.4.6, and Zod from 4.6.5 to 4.6.7, with the resolved versions recorded in the lockfile. These compatible updates address the production dependency advisories reported by npm; no application feature or authentication policy changed.
+- Validation: `npm audit --omit=dev` reports zero known vulnerabilities after the updates, and `npm run lint`, `npm run typecheck`, `npm run build`, and `git diff --check` passed. The audit result describes the current dependency database, not a complete security assessment.
+- No live database, account, storage, or email-provider integration was exercised for this update. Existing release gaps and the milestone count remain **2 of 12 (17%)**.
+
 ## Updating this file
 
 
